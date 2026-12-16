@@ -1,14 +1,42 @@
-# Portfolio
+# Terraform Portfolio - React Application
 
-A portfolio single page application using React and Material UI
+This repository contains a React portfolio application deployed on AWS EC2.
 
-# Execution Flow: on Linux Machine
-```
-git clone https://github.com/krishnamaram3/portfolio.git && cd portfolio/reactjs
-vi src/components/Skills.js
-const API_BASE_URL
-npm install
-npm install react-scripts
-npm start
-http://localhost:3000/
-```
+## Technology Stack
+
+- React.js
+- Node.js
+- npm
+- Git
+- AWS EC2
+- Ubuntu 24.04 LTS
+
+## Project Structure
+
+- public/ - Static assets
+- src/ - React application source code
+- package.json - Project dependencies
+- package-lock.json - Dependency lock file
+- spa-fallback.conf - SPA fallback configuration
+
+## Run the Application
+
+Install dependencies:
+
+    npm install
+
+Start the application:
+
+    npm start
+
+Application URL:
+
+    http://localhost:3000/
+
+## Deployment
+
+The React application is deployed on an AWS EC2 Ubuntu instance.
+
+## Infrastructure
+
+Terraform infrastructure automation is maintained separately in the terraform-infrastructure repository.
